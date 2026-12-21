@@ -1,5 +1,5 @@
 > [!NOTE]
-> **OpenChoreo is now OpenRiti.** We’re partway through the renaming process. The code still lives in the [openchoreo](https://github.com/openchoreo) GitHub organization and will move to [openriti-platform](https://github.com/openriti-platform) with the v1.4 release in January 2027. Existing installations running OpenChoreo v1.3 or earlier will continue to work.
+> **OpenChoreo is now OpenRiti.** The code has moved to the [openriti-platform](https://github.com/openriti-platform) GitHub organization, and the main repository is now [openriti-platform/openriti](https://github.com/openriti-platform/openriti). Links to the repositories that were here redirect to their new home. Existing installations running OpenChoreo v1.3 or earlier will continue to work.
 
 <div align="left">
 
